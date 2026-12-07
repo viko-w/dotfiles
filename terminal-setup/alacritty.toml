@@ -6,7 +6,7 @@ WINIT_X11_SCALE_FACTOR = "1"
 dynamic_padding = true
 decorations = "full"
 title = "Alacritty@CachyOS"
-opacity = 0.95
+opacity = 0.8
 decorations_theme_variant = "Dark"
 
 
@@ -26,18 +26,18 @@ multiplier = 3
 draw_bold_text_with_bright_colors = true
 
 [colors.primary]
-background = "0x2E3440"
-foreground = "0xD8DEE9"
+background = "0x15141b"
+foreground = "0xbdbdbd"
 
 [colors.normal]
-black = "0x3B4252"
-red = "0xBF616A"
-green = "0xA3BE8C"
-yellow = "0xEBCB8B"
-blue = "0x81A1C1"
-magenta = "0xB48EAD"
+black = "0x15141b" #"0x3B4252"
+red = "0xff6767" #"0xBF616A"
+green = "0x61ffca" #"0xA3BE8C"
+yellow = "0xffca85" #"0xEBCB8B"
+blue = "0x82e2ff" #"0x81A1C1"
+magenta = "0xa277ff" #"0xB48EAD"
 cyan = "0x88C0D0"
-white = "0xE5E9F0"
+white = "0xedecee" #"0xE5E9F0"
 
 [colors.bright]
 black = "0x4C566A"
