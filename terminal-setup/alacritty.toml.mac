@@ -1,0 +1,76 @@
+[general]
+live_config_reload = true
+
+[window]
+padding = { x = 14, y = 12 }
+opacity = 0.85
+
+dimensions = { columns = 150, lines = 40 }
+dynamic_title = true
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[font]
+normal = { family = "Menlo", style = "Regular" }
+bold = { family = "Menlo", style = "Bold" }
+italic = { family = "Menlo", style = "Italic" }
+size = 12.0
+offset = { x = 0, y = 1 }
+
+[cursor]
+style = { shape = "Beam", blinking = "On" }
+blink_interval = 600
+
+[selection]
+save_to_clipboard = true
+
+[mouse]
+hide_when_typing = true
+
+[colors.primary]
+background = "#11111B"
+foreground = "#CDD6F4"
+dim_foreground = "#7F849C"
+bright_foreground = "#F5E0E6"
+
+[colors.cursor]
+text = "#11111B"
+cursor = "#F5E0E6"
+
+[colors.selection]
+text = "#CDD6F4"
+background = "#45475A"
+
+[colors.normal]
+black = "#45475A"
+red = "#F38BA8"
+green = "#A6E3A1"
+yellow = "#F9E2AF"
+blue = "#89B4FA"
+magenta = "#F5C2E7"
+cyan = "#94E2D5"
+white = "#BAC2DE"
+
+[colors.bright]
+black = "#585B70"
+red = "#F38BA8"
+green = "#A6E3A1"
+yellow = "#F9E2AF"
+blue = "#89B4FA"
+magenta = "#F5C2E7"
+cyan = "#94E2D5"
+white = "#A6ADC8"
+
+[bell]
+animation = "EaseOutExpo"
+duration = 0
+color = "#F38BA8"
+
+[terminal]
+osc52 = "CopyPaste"
+
+[env]
+TERM = "xterm-256color"
+
